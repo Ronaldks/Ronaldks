@@ -1,6 +1,4 @@
 - 👋 Hi, I’m @Ronaldks
-- 👀 I’m interestedin Cybersecurity and Artificial Intelligence
-- 🌱 I’m currently doing Btech in computer science
 - 📫  reach me- ksronald718@gmail.com
 
 <!---
